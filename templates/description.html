@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Description</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-image: url('{{ url_for('static', filename='inp1.jpg') }}');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            color: #fff;
+            margin: 0;
+            padding: 20px;
+            backdrop-filter: blur(5px);
+            overflow-y: auto;
+            height: 100vh;
+        }
+
+        h2, h3 {
+            color: #ffcc00;
+            text-shadow: 2px 2px 8px rgba(0,0,0,0.7);
+            margin-bottom: 15px;
+            text-align: center;
+        }
+
+        h2 {
+            font-size: 2.5rem;
+        }
+
+        h3 {
+            font-size: 2rem;
+            margin-top: 30px;
+        }
+
+        p, li {
+            font-size: 1.2rem;
+            line-height: 1.8;
+            color: #ddd;
+        }
+
+        ul, ol {
+            background-color: rgba(0, 0, 0, 0.7);
+            padding: 20px;
+            border-radius: 20px;
+            box-shadow: 0 8px 16px rgba(0,0,0,0.3);
+            margin-bottom: 30px;
+        }
+
+        li {
+            padding: 10px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+        }
+
+        li:last-child {
+            border-bottom: none;
+        }
+
+        .btn {
+            background-color: #1e90ff;
+            color: #fff;
+            padding: 14px 24px;
+            margin: 20px;
+            border: none;
+            cursor: pointer;
+            width: 300px;
+            font-size: 18px;
+            font-weight: bold;
+            border-radius: 25px;
+            box-shadow: 0 8px 16px rgba(0,0,0,0.2);
+            transition: transform 0.2s, background-color 0.3s;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+        }
+
+        .btn:hover {
+            background-color: #0077cc;
+            transform: translateY(-3px);
+        }
+
+        .return-btn {
+            background-color: #4CAF50;
+        }
+
+        .return-btn:hover {
+            background-color: #3d8b40;
+        }
+
+        @media (max-width: 600px) {
+            h2, h3 {
+                font-size: 2rem;
+            }
+            p, li {
+                font-size: 1rem;
+            }
+            .btn {
+                width: 100%;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<h2>🛡️ Intelligent Detection of Malicious Websites Using Machine Learning 🛡️</h2>
+
+<h3>🌐 Introduction</h3>
+<p>
+    The rapid growth of the internet has made web browsing a major part of everyday life, but it also increases the risk of users accessing **malicious websites** designed for phishing, malware distribution, scams, and data theft. Traditional rule-based detection methods struggle to keep up with evolving cyber threats.
+    <br><br>
+    Machine Learning (ML) provides a smart and adaptive way to detect harmful websites by analyzing their features such as URL patterns, domain behavior, content structure, SSL certificate details, and traffic patterns. ML can accurately classify websites as **legitimate or malicious**, improving cybersecurity for individuals and organizations.
+</p>
+
+<h3>🎯 Moto of the Concept</h3>
+<ul>
+    <li>🔎 **Detect Harmful Websites** – Identify phishing, malware-hosting, and fraudulent websites.</li>
+    <li>🤖 **Automate Threat Analysis** – Use ML to detect suspicious patterns in URLs and website behavior.</li>
+    <li>🔐 **Protect User Data** – Prevent credential theft and sensitive information leakage.</li>
+    <li>⚡ **Enable Fast and Accurate Detection** – Reduce manual analysis and minimize false positives.</li>
+    <li>🛡️ **Enhance Internet Security** – Provide safer browsing environments for users.</li>
+</ul>
+
+<h3>🚀 Advantages of ML-Based Malicious Website Detection</h3>
+<ol>
+    <li>⚡ **High Detection Accuracy** – ML models detect threats better than traditional blacklists.</li>
+    <li>🧠 **Learning from New Threats** – Models continuously adapt to new attack patterns.</li>
+    <li>📈 **Handles Large-Scale Data** – Efficiently analyzes millions of URLs and website features.</li>
+    <li>🔍 **Early Threat Identification** – Identifies malicious intent even before the attack executes.</li>
+    <li>🤖 **Automation** – Reduces the need for manual cybersecurity monitoring.</li>
+</ol>
+
+<h3>🌍 Applications</h3>
+<ul>
+    <li>🏢 **Corporate Internet Security**</li>
+    <li>🌐 **Web Browsers (Chrome, Firefox, Edge)**</li>
+    <li>💳 **Online Banking Security Systems**</li>
+    <li>☁️ **Cloud Security Solutions**</li>
+    <li>📶 **Internet Service Providers (ISPs)**</li>
+</ul>
+
+<h3>🔍 Uses of ML-Based Website Threat Detection</h3>
+<ul>
+    <li>🎣 **Detecting Phishing Websites**</li>
+    <li>🦠 **Preventing Malware Downloads**</li>
+    <li>🚫 **Blocking Fraudulent E-commerce Sites**</li>
+    <li>🔐 **Enhancing Safe Browsing Protection**</li>
+    <li>⚔️ **Improving Threat Intelligence Systems**</li>
+</ul>
+
+<h3>💀 Types of Malicious Website Threats</h3>
+<ul>
+    <li>🎣 **Phishing Websites**</li>
+    <li>🦠 **Malware / Ransomware Sites**</li>
+    <li>🚨 **Drive-by Download Attacks**</li>
+    <li>🌐 **Fake Login / Credential Theft Pages**</li>
+    <li>💳 **Scam and Fraud Websites**</li>
+</ul>
+
+<h3>🚨 Challenges in Malicious Website Detection</h3>
+<ul>
+    <li>🎭 **Evasion Techniques** – Attackers constantly change URL patterns to bypass filters.</li>
+    <li>🧩 **Imbalanced Data** – Malicious websites are fewer compared to normal sites.</li>
+    <li>🔎 **Complex Website Features** – Dynamic content makes detection hard.</li>
+    <li>⚡ **Real-Time Classification** – Requires fast prediction for user safety.</li>
+    <li>🛡️ **Rapidly Evolving Threats** – New phishing and scam patterns appear daily.</li>
+</ul>
+
+<h3>✅ Conclusion</h3>
+<p>
+    Intelligent malicious website detection using Machine Learning is a powerful approach to modern cybersecurity. By analyzing website structures, URLs, SSL information, and behavioral factors, ML models can accurately classify harmful sites and protect users from cyber attacks. As cyber threats evolve, ML-driven systems offer scalable, adaptive, and highly effective solutions for safer internet usage.
+</p>
+
+<!-- Return Home Button -->
+<button onclick="window.location.href='/'" class="btn return-btn">
+    🏠 Return Home
+</button>
+
+</body>
+</html>
